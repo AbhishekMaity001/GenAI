@@ -13,4 +13,6 @@ langchain-google-genai
 langchain_tavily
 langchain-mcp-adapters
 mcp
+deepagents
+tavily-python
 # uv add ipykernel

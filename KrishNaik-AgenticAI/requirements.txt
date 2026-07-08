@@ -15,4 +15,6 @@ langchain-mcp-adapters
 mcp
 deepagents
 tavily-python
+langsmith
+opennai
 # uv add ipykernel

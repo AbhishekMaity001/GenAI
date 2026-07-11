@@ -24,9 +24,7 @@ async def main():
 
     tools = await client.get_tools()
     model = ChatGroq(model="openai/gpt-oss-20b")
-    agent = create_react_agent(
-        model, tools
-    )
+    agent = create_react_agent(model, tools)
 
     math_response = await agent.ainvoke(
         {"messages": [{"role": "user", "content": "what's (3+5) x 12?"}]}

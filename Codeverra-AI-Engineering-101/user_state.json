@@ -1,0 +1,12 @@
+{
+  "Ramesh": {
+    "diet": "vegetarian",
+    "travel_class": "flights or 1st class AC"
+  },
+  "asha": {
+    "name": "Asha",
+    "budget": "affordable",
+    "preferred_transport": "bus",
+    "hotel_preference": "affordable"
+  }
+}

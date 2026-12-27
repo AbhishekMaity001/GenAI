@@ -1,0 +1,27 @@
+{
+  "user_id": "asha",
+  "id": "4bd9e654",
+  "events": [
+    {
+      "role": "user",
+      "content": "Let's plan a weekend in Jaipur. Any food suggestions?",
+      "time": 1798371794.4604726
+    },
+    {
+      "role": "assistant",
+      "content": "Jaipur, known as the Pink City, offers a rich culinary experience with its traditional Rajasthani cuisine as well as other North Indian delights. Here are some food suggestions you might enjoy during your weekend in Jaipur:\n\n1. Dal Baati Churma: A traditional Rajasthani dish consisting of lentils (dal), baked wheat balls (baati), and a sweet crushed wheat mixture (churma).\n\n2. Laal Maas: A spicy mutton curry made with red chilies and yogurt, a must-try for non-vegetarians.\n\n3. Ghewar: A sweet delicacy often enjoyed during festivals, made from flour and soaked in sugar syrup.\n\n4. Kachori: A spicy stuffed pastry, perfect for a snack.\n\n5. Pyaaz Kachori: A variation of kachori stuffed with spicy onion filling.\n\n6. Gatte ki Sabzi: Gram flour dumplings cooked in a spicy yogurt-based curry.\n\n7. Rajasthani Thali: A platter that includes a variety of Rajasthani dishes, giving you a comprehensive taste of the local cuisine.\n\nFor street food and local flavors, you can try:\n\n- Samosa\n- Mirchi Bada (stuffed chili fritters)\n- Rabri (a sweet condensed milk dessert)\n\nWould you like recommendations for specific restaurants or food markets in Jaipur?",
+      "time": 1798371798.6716766
+    },
+    {
+      "role": "user",
+      "content": "My name is Asha and i am poor and i like to travel by bus and affordable hotels",
+      "time": 1798371841.8620427
+    },
+    {
+      "role": "assistant",
+      "content": "Nice to meet you, Asha! Since you prefer traveling by bus and staying in affordable hotels, I can help you find budget-friendly travel options and accommodations in Jaipur. \n\nWould you like me to suggest some affordable hotels and bus services for your weekend trip to Jaipur?",
+      "time": 1798371845.9210844
+    }
+  ],
+  "state": {}
+}

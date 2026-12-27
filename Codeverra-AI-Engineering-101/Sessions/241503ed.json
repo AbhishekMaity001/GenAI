@@ -1,0 +1,47 @@
+{
+  "user_id": "Ramesh",
+  "id": "241503ed",
+  "events": [
+    {
+      "role": "user",
+      "content": "hello my name is Ramesh and i am a software engineer living in mumbai.  i am planning to travel to goa in december!!",
+      "time": 1798371217.180842
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Ramesh! That sounds like a great plan\u2014Goa in December is beautiful with pleasant weather and lots of activities. Do you need any help with travel tips, places to visit, accommodation recommendations, or anything else for your trip?",
+      "time": 1798371219.1949623
+    },
+    {
+      "role": "user",
+      "content": "do you know where i am planning to go now?",
+      "time": 1798371219.204163
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, you mentioned that you are planning to travel to Goa in December. If you'd like, I can help you with more details or suggestions for your trip!",
+      "time": 1798371220.6826606
+    },
+    {
+      "role": "user",
+      "content": "do you know my name. ",
+      "time": 1798371220.6902506
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, you mentioned that your name is Ramesh. How can I assist you further with your travel plans?",
+      "time": 1798371222.1592731
+    },
+    {
+      "role": "user",
+      "content": "do you know my profession. ",
+      "time": 1798371222.1755877
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, you mentioned that you are a software engineer living in Mumbai. How can I assist you with your travel plans to Goa?",
+      "time": 1798371223.809334
+    }
+  ],
+  "state": {}
+}

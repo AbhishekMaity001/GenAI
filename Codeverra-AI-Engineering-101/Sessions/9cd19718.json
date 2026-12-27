@@ -1,0 +1,21 @@
+{
+  "user_id": "Ramesh",
+  "id": "9cd19718",
+  "events": [
+    {
+      "role": "user",
+      "content": "I want 3 nights in Goa next month. By the way, I'm vegetarian and i prefer to travel by flights or 1st class AC. i am rich",
+      "time": 1798371771.8245683
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! You want to spend 3 nights in Goa next month. You prefer vegetarian food and like to travel by flights or 1st class AC. If you need help with booking or planning anything specific for your trip, just let me know!",
+      "time": 1798371776.6098182
+    }
+  ],
+  "state": {
+    "destination": "Goa",
+    "nights": "3",
+    "month": "next month"
+  }
+}
